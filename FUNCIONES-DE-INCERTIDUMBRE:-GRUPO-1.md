@@ -1,12 +1,5 @@
 # TRABAJO TEORÍA DE LA DECISIÓN: GRUPO 1
 
-## Integrantes del grupo:
-* Julia Barón Medinilla (Responsable)
-* Álvaro Bono León
-* Claudia García Barragán
-* Ana Gómez Montilla
-* Cristobal Morales Colchero
-
 ## Descripción del trabajo
 ### Objetivos del trabajo
 
