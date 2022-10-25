@@ -1,1 +1,1 @@
-Bienvenido al repositorio del **Grupo 2** de la asignatura _"Teoría de la Decisión"_.
+Bienvenido al repositorio del **Grupo 1** de la asignatura _"Teoría de la Decisión"_.
